@@ -148,10 +148,13 @@ const Navbar = () => (
     initial={{ y: -80, opacity: 0 }}
     animate={{ y: 0, opacity: 1 }}
     transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-    className="fixed left-0 right-0 top-0 z-50"
+    className="fixed left-0 right-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-5"
   >
-    <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 sm:px-10 sm:py-7">
-      <a href="#top" className="text-xl font-extrabold uppercase tracking-tighter text-black sm:text-2xl">
+    <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 rounded-[1.8rem] border border-black/6 bg-white/82 px-4 py-3 shadow-[0_14px_40px_rgba(0,0,0,0.06)] backdrop-blur-xl sm:gap-6 sm:rounded-full sm:px-7 sm:py-4">
+      <a
+        href="#top"
+        className="min-w-0 shrink text-lg font-extrabold uppercase tracking-tighter text-black sm:text-2xl"
+      >
         MarEden<span className="text-primary">.</span>
       </a>
       <div className="hidden items-center gap-8 md:flex">
@@ -167,9 +170,10 @@ const Navbar = () => (
       </div>
       <a
         href="#camere"
-        className="rounded-full bg-black px-6 py-2.5 text-[10px] font-bold uppercase tracking-[0.2em] text-white shadow-xl shadow-black/10 transition-transform hover:scale-105 active:scale-95 sm:px-8 sm:py-3 sm:text-[11px]"
+        className="shrink-0 rounded-full bg-black px-4 py-2 text-center text-[9px] font-bold uppercase tracking-[0.14em] text-white shadow-xl shadow-black/10 transition-transform hover:scale-105 active:scale-95 sm:px-8 sm:py-3 sm:text-[11px] sm:tracking-[0.2em]"
       >
-        Scopri le camere
+        <span className="sm:hidden">Camere</span>
+        <span className="hidden sm:inline">Scopri le camere</span>
       </a>
     </div>
   </motion.nav>
@@ -196,9 +200,9 @@ const Hero = () => {
 
       <div className="relative z-10 mx-auto grid min-h-[calc(100vh-7rem)] max-w-7xl items-center gap-12 lg:grid-cols-[1.02fr_0.98fr]">
         <motion.div style={{ y: contentY }} className="max-w-2xl">
-          <div className="mb-6 inline-flex items-center gap-3 rounded-full border border-black/8 bg-white/80 px-4 py-2 backdrop-blur-xl">
+          <div className="mb-6 inline-flex max-w-full flex-wrap items-center gap-2 rounded-full border border-black/8 bg-white/80 px-4 py-2 backdrop-blur-xl">
             <MapPin className="h-4 w-4 text-primary" />
-            <span className="text-[10px] font-black uppercase tracking-[0.28em] text-black/45">
+            <span className="text-[9px] font-black uppercase tracking-[0.14em] text-black/45 sm:text-[10px] sm:tracking-[0.28em]">
               Porto Empedocle, vicino Scala dei Turchi
             </span>
           </div>
@@ -215,13 +219,13 @@ const Hero = () => {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
               href="#camere"
-              className="inline-flex items-center justify-center rounded-full bg-black px-7 py-4 text-[11px] font-black uppercase tracking-[0.24em] text-white transition-transform hover:scale-[1.02]"
+              className="inline-flex w-full items-center justify-center rounded-full bg-black px-5 py-4 text-center text-[10px] font-black uppercase tracking-[0.14em] text-white transition-transform hover:scale-[1.02] sm:w-auto sm:px-7 sm:text-[11px] sm:tracking-[0.24em]"
             >
               Guarda le camere
             </a>
             <a
               href="#galleria"
-              className="inline-flex items-center justify-center rounded-full border border-black/10 bg-white/80 px-7 py-4 text-[11px] font-black uppercase tracking-[0.24em] text-black/60 backdrop-blur-xl transition-colors hover:text-black"
+              className="inline-flex w-full items-center justify-center rounded-full border border-black/10 bg-white/80 px-5 py-4 text-center text-[10px] font-black uppercase tracking-[0.14em] text-black/60 backdrop-blur-xl transition-colors hover:text-black sm:w-auto sm:px-7 sm:text-[11px] sm:tracking-[0.24em]"
             >
               Esplora la struttura
             </a>
@@ -238,7 +242,7 @@ const Hero = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/5 to-transparent" />
               <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
-                <div className="inline-flex rounded-full bg-white/16 px-4 py-2 text-[10px] font-black uppercase tracking-[0.24em] text-white backdrop-blur-xl">
+                <div className="inline-flex max-w-full rounded-full bg-white/16 px-4 py-2 text-[9px] font-black uppercase tracking-[0.14em] text-white backdrop-blur-xl sm:text-[10px] sm:tracking-[0.24em]">
                   Facciata, luce e carattere contemporaneo
                 </div>
               </div>
@@ -574,13 +578,13 @@ function RoomChooserSection() {
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
               <a
                 href="#galleria"
-                className="inline-flex items-center justify-center rounded-full bg-black px-7 py-4 text-[11px] font-black uppercase tracking-[0.24em] text-white transition-transform hover:scale-[1.02]"
+                className="inline-flex w-full items-center justify-center rounded-full bg-black px-5 py-4 text-center text-[10px] font-black uppercase tracking-[0.14em] text-white transition-transform hover:scale-[1.02] sm:w-auto sm:px-7 sm:text-[11px] sm:tracking-[0.24em]"
               >
                 Continua con la galleria
               </a>
               <a
                 href="#top"
-                className="inline-flex items-center justify-center rounded-full border border-black/10 bg-white px-7 py-4 text-[11px] font-black uppercase tracking-[0.24em] text-black/60 transition-colors hover:text-black"
+                className="inline-flex w-full items-center justify-center rounded-full border border-black/10 bg-white px-5 py-4 text-center text-[10px] font-black uppercase tracking-[0.14em] text-black/60 transition-colors hover:text-black sm:w-auto sm:px-7 sm:text-[11px] sm:tracking-[0.24em]"
               >
                 Torna alla panoramica
               </a>
@@ -757,7 +761,7 @@ const Footer = () => (
 
 export function MaredenExperience() {
   return (
-    <main className="bg-white">
+    <main className="overflow-x-clip bg-white">
       <Navbar />
       <Hero />
       <StructureSection />
