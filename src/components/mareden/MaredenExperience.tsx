@@ -756,6 +756,17 @@ const Footer = () => (
         </div>
       </div>
     </div>
+    <div className="mx-auto mt-14 max-w-7xl px-6 text-xs text-white/30 sm:px-10">
+      Sito realizzato da{" "}
+      <a
+        href="https://davidemarchica.it/servizi/siti-web-agrigento/"
+        target="_blank"
+        rel="noopener"
+        className="text-white/50 underline-offset-4 transition hover:text-white hover:underline"
+      >
+        Davide Marchica
+      </a>
+    </div>
   </footer>
 );
 
